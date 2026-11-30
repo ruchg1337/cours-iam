@@ -16,8 +16,17 @@ ABAC
 ACF2
 : Access Control Facility 2, équivalent de RACF édité par Broadcom (ex-CA)
 
+ACR
+: Authentication Context Class Reference, affirmation OIDC (`acr`) qui indique le niveau d'authentification atteint
+
 AD
 : Active Directory, annuaire Microsoft installé sur site
+
+AMR
+: Authentication Methods References, affirmation OIDC (`amr`) qui liste les moyens d'authentification utilisés
+
+ANSI
+: American National Standards Institute, organisme de normalisation des États-Unis
 
 ANSSI
 : Agence nationale de la sécurité des systèmes d'information (France)
@@ -32,7 +41,6 @@ AWS
 : Amazon Web Services, fournisseur cloud d'Amazon
 
 ## C
-
 
 CASB
 : Cloud Access Security Broker, intermédiaire de sécurité entre utilisateurs et services cloud
@@ -60,8 +68,14 @@ CTAP
 DAC
 : Discretionary Access Control, contrôle d'accès où le propriétaire décide
 
+DBIR
+: Data Breach Investigations Report, rapport annuel de Verizon sur les intrusions
+
 DNS
 : Domain Name System, système de noms de domaine
+
+DS
+: Directory Server, serveur d'annuaire (389 DS : annuaire LDAP open source)
 
 ## E
 
@@ -95,7 +109,6 @@ HAL
 HAR
 : HTTP Archive, fichier qui enregistre les échanges d'un navigateur, cookies de session compris
 
-
 ## I
 
 IA
@@ -106,6 +119,9 @@ IAL
 
 IAM
 : Identity and Access Management, gestion des identités et des accès
+
+IBAN
+: International Bank Account Number, numéro international de compte bancaire
 
 ID
 : Identifier ; « ID token » = jeton d'identité d'OpenID Connect
@@ -122,6 +138,9 @@ IETF
 IGA
 : Identity Governance and Administration, gouvernance et administration des identités (cycle de vie, rôles, revues)
 
+INCITS
+: InterNational Committee for Information Technology Standards, comité de normalisation américain (norme RBAC ANSI/INCITS 359-2004)
+
 ISO
 : International Organization for Standardization, organisation internationale de normalisation
 
@@ -129,6 +148,12 @@ IT
 : Information Technology, l'informatique
 
 ## J
+
+JSON
+: JavaScript Object Notation, format texte d'échange de données
+
+JWKS
+: JSON Web Key Set, ensemble des clés publiques qu'un fournisseur publie pour faire vérifier ses signatures
 
 JWT
 : JSON Web Token, jeton signé au format JSON
@@ -197,6 +222,9 @@ PBKDF2
 PCI DSS
 : Payment Card Industry Data Security Standard, norme de sécurité des cartes de paiement
 
+PDF
+: Portable Document Format, format de document
+
 PDP
 : Policy Decision Point, point de décision (qui décide d'autoriser)
 
@@ -241,8 +269,14 @@ RH
 ROPC
 : Resource Owner Password Credentials, ancien flux OAuth où l'application manipule le mot de passe (abandonné)
 
+RP
+: Relying Party, partie qui fait confiance : l'application qui s'appuie sur le fournisseur d'identité (nom OIDC du SP)
+
 RS
 : Recueil systématique du droit fédéral suisse
+
+RS256
+: Algorithme de signature RSA avec SHA-256, le plus courant pour les JWT
 
 RSSI
 : Responsable de la sécurité des systèmes d'information
@@ -258,6 +292,9 @@ SAML
 SCIM
 : System for Cross-domain Identity Management, API standard pour créer, modifier et désactiver des comptes
 
+SHA-1
+: Secure Hash Algorithm 1, ancienne fonction de hachage, obsolète
+
 SHA-256
 : Secure Hash Algorithm 256 bits, fonction de hachage rapide (inadaptée aux mots de passe)
 
@@ -272,6 +309,12 @@ SMS
 
 SP
 : Service Provider, fournisseur de service (l'application qui reçoit la preuve)
+
+SPIFFE
+: Secure Production Identity Framework For Everyone, standard d'identités cryptographiques pour les services
+
+SPIRE
+: SPIFFE Runtime Environment, implémentation de référence de SPIFFE
 
 SSE
 : Security Service Edge, offre regroupant CASB, filtrage web et accès réseau Zero Trust
