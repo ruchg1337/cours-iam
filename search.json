@@ -1448,7 +1448,7 @@
     "href": "glossaire.html#a",
     "title": "Glossaire",
     "section": "A",
-    "text": "A\n\nAAL\n\nAuthenticator Assurance Level, niveau de confiance dans l’authentification (NIST)\n\nABAC\n\nAttribute-Based Access Control, contrôle d’accès fondé sur les attributs\n\nACF2\n\nAccess Control Facility 2, équivalent de RACF édité par Broadcom (ex-CA)\n\nAD\n\nActive Directory, annuaire Microsoft installé sur site\n\nANSSI\n\nAgence nationale de la sécurité des systèmes d’information (France)\n\nAPI\n\nApplication Programming Interface, interface qu’une application expose à d’autres programmes\n\nATC\n\nAnnual Technical Conference (USENIX)\n\nAWS\n\nAmazon Web Services, fournisseur cloud d’Amazon"
+    "text": "A\n\nAAL\n\nAuthenticator Assurance Level, niveau de confiance dans l’authentification (NIST)\n\nABAC\n\nAttribute-Based Access Control, contrôle d’accès fondé sur les attributs\n\nACF2\n\nAccess Control Facility 2, équivalent de RACF édité par Broadcom (ex-CA)\n\nACR\n\nAuthentication Context Class Reference, affirmation OIDC (acr) qui indique le niveau d’authentification atteint\n\nAD\n\nActive Directory, annuaire Microsoft installé sur site\n\nAMR\n\nAuthentication Methods References, affirmation OIDC (amr) qui liste les moyens d’authentification utilisés\n\nANSI\n\nAmerican National Standards Institute, organisme de normalisation des États-Unis\n\nANSSI\n\nAgence nationale de la sécurité des systèmes d’information (France)\n\nAPI\n\nApplication Programming Interface, interface qu’une application expose à d’autres programmes\n\nATC\n\nAnnual Technical Conference (USENIX)\n\nAWS\n\nAmazon Web Services, fournisseur cloud d’Amazon"
   },
   {
     "objectID": "glossaire.html#c",
@@ -1462,7 +1462,7 @@
     "href": "glossaire.html#d",
     "title": "Glossaire",
     "section": "D",
-    "text": "D\n\nDAC\n\nDiscretionary Access Control, contrôle d’accès où le propriétaire décide\n\nDNS\n\nDomain Name System, système de noms de domaine"
+    "text": "D\n\nDAC\n\nDiscretionary Access Control, contrôle d’accès où le propriétaire décide\n\nDBIR\n\nData Breach Investigations Report, rapport annuel de Verizon sur les intrusions\n\nDNS\n\nDomain Name System, système de noms de domaine\n\nDS\n\nDirectory Server, serveur d’annuaire (389 DS : annuaire LDAP open source)"
   },
   {
     "objectID": "glossaire.html#e",
@@ -1497,14 +1497,14 @@
     "href": "glossaire.html#i",
     "title": "Glossaire",
     "section": "I",
-    "text": "I\n\nIA\n\nIntelligence artificielle\n\nIAL\n\nIdentity Assurance Level, niveau de confiance dans la vérification de l’identité (NIST)\n\nIAM\n\nIdentity and Access Management, gestion des identités et des accès\n\nID\n\nIdentifier ; « ID token » = jeton d’identité d’OpenID Connect\n\nIdP\n\nIdentity Provider, fournisseur d’identité (celui qui authentifie et émet la preuve)\n\nIEC\n\nInternational Electrotechnical Commission, coéditrice des normes ISO/IEC\n\nIETF\n\nInternet Engineering Task Force, organisme qui publie les RFC\n\nIGA\n\nIdentity Governance and Administration, gouvernance et administration des identités (cycle de vie, rôles, revues)\n\nISO\n\nInternational Organization for Standardization, organisation internationale de normalisation\n\nIT\n\nInformation Technology, l’informatique"
+    "text": "I\n\nIA\n\nIntelligence artificielle\n\nIAL\n\nIdentity Assurance Level, niveau de confiance dans la vérification de l’identité (NIST)\n\nIAM\n\nIdentity and Access Management, gestion des identités et des accès\n\nIBAN\n\nInternational Bank Account Number, numéro international de compte bancaire\n\nID\n\nIdentifier ; « ID token » = jeton d’identité d’OpenID Connect\n\nIdP\n\nIdentity Provider, fournisseur d’identité (celui qui authentifie et émet la preuve)\n\nIEC\n\nInternational Electrotechnical Commission, coéditrice des normes ISO/IEC\n\nIETF\n\nInternet Engineering Task Force, organisme qui publie les RFC\n\nIGA\n\nIdentity Governance and Administration, gouvernance et administration des identités (cycle de vie, rôles, revues)\n\nINCITS\n\nInterNational Committee for Information Technology Standards, comité de normalisation américain (norme RBAC ANSI/INCITS 359-2004)\n\nISO\n\nInternational Organization for Standardization, organisation internationale de normalisation\n\nIT\n\nInformation Technology, l’informatique"
   },
   {
     "objectID": "glossaire.html#j",
     "href": "glossaire.html#j",
     "title": "Glossaire",
     "section": "J",
-    "text": "J\n\nJWT\n\nJSON Web Token, jeton signé au format JSON"
+    "text": "J\n\nJSON\n\nJavaScript Object Notation, format texte d’échange de données\n\nJWKS\n\nJSON Web Key Set, ensemble des clés publiques qu’un fournisseur publie pour faire vérifier ses signatures\n\nJWT\n\nJSON Web Token, jeton signé au format JSON"
   },
   {
     "objectID": "glossaire.html#l",
@@ -1539,21 +1539,21 @@
     "href": "glossaire.html#p",
     "title": "Glossaire",
     "section": "P",
-    "text": "P\n\nPAM\n\nPrivileged Access Management, gestion des accès à privilèges (comptes administrateur)\n\nPBAC\n\nPolicy-Based Access Control, contrôle d’accès par règles externalisées\n\nPBKDF2\n\nPassword-Based Key Derivation Function 2, fonction de hachage lente pour mots de passe\n\nPCI DSS\n\nPayment Card Industry Data Security Standard, norme de sécurité des cartes de paiement\n\nPDP\n\nPolicy Decision Point, point de décision (qui décide d’autoriser)\n\nPEP\n\nPolicy Enforcement Point, point d’application (qui bloque ou laisse passer)\n\nPFPDT\n\nPréposé fédéral à la protection des données et à la transparence (Suisse)\n\nPIN\n\nPersonal Identification Number, code personnel à chiffres\n\nPIP\n\nPolicy Information Point, point d’information (qui fournit les attributs)\n\nPKCE\n\nProof Key for Code Exchange, protection du code d’autorisation OAuth par un secret temporaire"
+    "text": "P\n\nPAM\n\nPrivileged Access Management, gestion des accès à privilèges (comptes administrateur)\n\nPBAC\n\nPolicy-Based Access Control, contrôle d’accès par règles externalisées\n\nPBKDF2\n\nPassword-Based Key Derivation Function 2, fonction de hachage lente pour mots de passe\n\nPCI DSS\n\nPayment Card Industry Data Security Standard, norme de sécurité des cartes de paiement\n\nPDF\n\nPortable Document Format, format de document\n\nPDP\n\nPolicy Decision Point, point de décision (qui décide d’autoriser)\n\nPEP\n\nPolicy Enforcement Point, point d’application (qui bloque ou laisse passer)\n\nPFPDT\n\nPréposé fédéral à la protection des données et à la transparence (Suisse)\n\nPIN\n\nPersonal Identification Number, code personnel à chiffres\n\nPIP\n\nPolicy Information Point, point d’information (qui fournit les attributs)\n\nPKCE\n\nProof Key for Code Exchange, protection du code d’autorisation OAuth par un secret temporaire"
   },
   {
     "objectID": "glossaire.html#r",
     "href": "glossaire.html#r",
     "title": "Glossaire",
     "section": "R",
-    "text": "R\n\nRACF\n\nResource Access Control Facility, gestion des identités et des accès sur les mainframes IBM z/OS\n\nRBAC\n\nRole-Based Access Control, contrôle d’accès fondé sur les rôles\n\nReBAC\n\nRelationship-Based Access Control, contrôle d’accès fondé sur les relations entre objets\n\nREST\n\nRepresentational State Transfer, style d’API web fondé sur HTTP\n\nRFC\n\nRequest For Comments, document de normalisation de l’IETF\n\nRGPD\n\nRèglement général sur la protection des données (Union européenne)\n\nRH\n\nRessources humaines\n\nROPC\n\nResource Owner Password Credentials, ancien flux OAuth où l’application manipule le mot de passe (abandonné)\n\nRS\n\nRecueil systématique du droit fédéral suisse\n\nRSSI\n\nResponsable de la sécurité des systèmes d’information"
+    "text": "R\n\nRACF\n\nResource Access Control Facility, gestion des identités et des accès sur les mainframes IBM z/OS\n\nRBAC\n\nRole-Based Access Control, contrôle d’accès fondé sur les rôles\n\nReBAC\n\nRelationship-Based Access Control, contrôle d’accès fondé sur les relations entre objets\n\nREST\n\nRepresentational State Transfer, style d’API web fondé sur HTTP\n\nRFC\n\nRequest For Comments, document de normalisation de l’IETF\n\nRGPD\n\nRèglement général sur la protection des données (Union européenne)\n\nRH\n\nRessources humaines\n\nROPC\n\nResource Owner Password Credentials, ancien flux OAuth où l’application manipule le mot de passe (abandonné)\n\nRP\n\nRelying Party, partie qui fait confiance : l’application qui s’appuie sur le fournisseur d’identité (nom OIDC du SP)\n\nRS\n\nRecueil systématique du droit fédéral suisse\n\nRS256\n\nAlgorithme de signature RSA avec SHA-256, le plus courant pour les JWT\n\nRSSI\n\nResponsable de la sécurité des systèmes d’information"
   },
   {
     "objectID": "glossaire.html#s",
     "href": "glossaire.html#s",
     "title": "Glossaire",
     "section": "S",
-    "text": "S\n\nSaaS\n\nSoftware as a Service, logiciel utilisé en ligne, hébergé par l’éditeur\n\nSAML\n\nSecurity Assertion Markup Language, protocole de fédération fondé sur XML (2005)\n\nSCIM\n\nSystem for Cross-domain Identity Management, API standard pour créer, modifier et désactiver des comptes\n\nSHA-256\n\nSecure Hash Algorithm 256 bits, fonction de hachage rapide (inadaptée aux mots de passe)\n\nSIEM\n\nSecurity Information and Event Management, plateforme qui centralise et analyse les journaux de sécurité\n\nSIM\n\nSubscriber Identity Module, la carte qui identifie un abonné mobile\n\nSMS\n\nShort Message Service, message texte sur téléphone mobile\n\nSP\n\nService Provider, fournisseur de service (l’application qui reçoit la preuve)\n\nSSE\n\nSecurity Service Edge, offre regroupant CASB, filtrage web et accès réseau Zero Trust\n\nSSH\n\nSecure Shell, protocole d’administration à distance sécurisé\n\nSSO\n\nSingle Sign-On, authentification unique\n\nSWG\n\nSecure Web Gateway, passerelle de filtrage du trafic web\n\nSWITCH\n\nFondation suisse qui opère le réseau et les services des hautes écoles (SWITCH edu-ID)"
+    "text": "S\n\nSaaS\n\nSoftware as a Service, logiciel utilisé en ligne, hébergé par l’éditeur\n\nSAML\n\nSecurity Assertion Markup Language, protocole de fédération fondé sur XML (2005)\n\nSCIM\n\nSystem for Cross-domain Identity Management, API standard pour créer, modifier et désactiver des comptes\n\nSHA-1\n\nSecure Hash Algorithm 1, ancienne fonction de hachage, obsolète\n\nSHA-256\n\nSecure Hash Algorithm 256 bits, fonction de hachage rapide (inadaptée aux mots de passe)\n\nSIEM\n\nSecurity Information and Event Management, plateforme qui centralise et analyse les journaux de sécurité\n\nSIM\n\nSubscriber Identity Module, la carte qui identifie un abonné mobile\n\nSMS\n\nShort Message Service, message texte sur téléphone mobile\n\nSP\n\nService Provider, fournisseur de service (l’application qui reçoit la preuve)\n\nSPIFFE\n\nSecure Production Identity Framework For Everyone, standard d’identités cryptographiques pour les services\n\nSPIRE\n\nSPIFFE Runtime Environment, implémentation de référence de SPIFFE\n\nSSE\n\nSecurity Service Edge, offre regroupant CASB, filtrage web et accès réseau Zero Trust\n\nSSH\n\nSecure Shell, protocole d’administration à distance sécurisé\n\nSSO\n\nSingle Sign-On, authentification unique\n\nSWG\n\nSecure Web Gateway, passerelle de filtrage du trafic web\n\nSWITCH\n\nFondation suisse qui opère le réseau et les services des hautes écoles (SWITCH edu-ID)"
   },
   {
     "objectID": "glossaire.html#t",
