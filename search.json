@@ -448,7 +448,7 @@
     "href": "labo/index.html#ce-quil-vous-faut",
     "title": "Labo : fédérer une application avec Keycloak, puis avec GitHub",
     "section": "Ce qu’il vous faut",
-    "text": "Ce qu’il vous faut\n\nDocker Desktop (ou Docker Engine avec le plugin compose), et 4 Go de mémoire libres.\nUn navigateur. Les ports 8080 (Keycloak) et 8000 (application) doivent être libres.\nPour la partie 2 : un compte GitHub (gratuit).\nAucun code à écrire. L’application est fournie, vous la configurez.\n\n\n\n\n\n\n\nNoteTéléchargement\n\n\n\nLe premier démarrage télécharge environ 700 Mo d’images Docker. Une connexion rapide est préférable pour la partie 0.",
+    "text": "Ce qu’il vous faut\n\nDocker Desktop (ou Docker Engine avec le plugin compose), et 4 Go de mémoire libres.\nGit, pour récupérer le kit (git --version doit répondre). À défaut, le kit se télécharge aussi en ZIP.\nUn navigateur. Les ports 8080 (Keycloak) et 8000 (application) doivent être libres.\nPour la partie 2 : un compte GitHub (gratuit).\nAucun code à écrire. L’application est fournie, vous la configurez.\n\n\n\n\n\n\n\nNoteTéléchargement\n\n\n\nLe premier démarrage télécharge environ 700 Mo d’images Docker. Une connexion rapide est préférable pour la partie 0.",
     "crumbs": [
       "Labo",
       "Labo : fédérer une application avec Keycloak, puis avec GitHub"
