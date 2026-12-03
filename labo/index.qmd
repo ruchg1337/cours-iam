@@ -52,6 +52,8 @@ Passkeys, durées de vie, casser pour comprendre, journaux.
 ## Ce qu'il vous faut
 
 - Docker Desktop (ou Docker Engine avec le plugin compose), et 4 Go de mémoire libres.
+- Git, pour récupérer le kit (`git --version` doit répondre). À défaut, le kit se télécharge aussi
+  en ZIP.
 - Un navigateur. Les ports 8080 (Keycloak) et 8000 (application) doivent être libres.
 - Pour la partie 2 : un compte GitHub (gratuit).
 - Aucun code à écrire. L'application est fournie, vous la configurez.
