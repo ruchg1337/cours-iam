@@ -40,13 +40,6 @@ L'intrusion chez Uber en 2022 n'a exploité aucune faille logicielle : un mot de
 série de notifications envoyées jusqu'à ce que la victime accepte ont suffi. Le contrôle des accès
 est devenu la nouvelle frontière.
 
-::: {.callout-tip title="À propos du « 80 % » que l'on cite souvent"}
-Le chiffre « plus de 80 % des intrusions impliquent des identifiants volés » vient des éditions
-2020 et 2021 du rapport Verizon. Il ne faut plus le citer tel quel : l'édition 2025 parle de 22 %
-des intrusions comme vecteur d'accès initial, et de 88 % dans la catégorie des attaques simples
-contre les applications web.
-:::
-
 ## Le fil rouge : Marie Dupont
 
 Marie est engagée le 1^er^ novembre comme gestionnaire de prestations à la **Caisse de pension
