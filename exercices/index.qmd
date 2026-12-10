@@ -1,6 +1,6 @@
 ---
 title: "Les exercices"
-subtitle: "Deux études de cas et des questions de révision"
+subtitle: "Deux études de cas et deux séries de questions de révision"
 ---
 
 Les études de cas n'ont pas une seule bonne réponse : ce qui compte, c'est la qualité des choix et
@@ -34,6 +34,16 @@ graves.
 Pour vérifier les acquis des chapitres 1 à 5 avant d'aborder la suite.
 
 *Après le chapitre 5.*
+:::
+
+::: {.carte}
+[Révision]{.num}
+
+### [Douze questions de révision](douze-questions.qmd)
+Vrai/faux, QCM et cas pratiques sur le cycle de vie, l'autorisation, l'authentification, les
+protocoles et la gouvernance.
+
+*Après le chapitre 8.*
 :::
 :::
 
