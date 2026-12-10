@@ -1,0 +1,214 @@
+---
+title: "Douze questions de révision"
+subtitle: "Chapitres 3 à 8"
+categories: ["Révision"]
+---
+
+Douze questions pour réviser : quatre vrai/faux, quatre questions théoriques ou QCM, quatre
+questions pratiques. Chaque réponse est dépliable sous sa question.
+
+## Vrai / Faux
+
+::: {.question}
+**1.** Vrai ou faux : le NIST recommande d'imposer un changement de mot de passe tous les 90 jours.
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**Faux.** NIST SP 800-63-4 recommande de ne changer un mot de passe que s'il a été volé. Le
+changement périodique pousse les utilisateurs à des variantes prévisibles (`Été2026!`,
+`Automne2026!`…). [Chapitre 5](../cours/05-authentification.qmd)
+:::
+
+::: {.question}
+**2.** Vrai ou faux : un jeton d'accès OAuth 2.0 suffit à une application pour savoir qui est
+l'utilisateur.
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**Faux.** OAuth 2.0 délègue un droit d'accès à une API. Il ne dit pas qui est l'utilisateur, ni
+comment il s'est authentifié. C'est le jeton d'identité d'OpenID Connect qui identifie
+l'utilisateur auprès de l'application. [Chapitre 7](../cours/07-protocoles.qmd)
+:::
+
+::: {.question}
+**3.** Vrai ou faux : le contenu d'un jeton JWT signé peut être lu par n'importe qui, sans aucune
+clé.
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**Vrai.** Un JWT est signé et encodé en Base64URL, pas chiffré. La signature garantit seulement
+qu'il n'a pas été modifié. On n'y met donc jamais de donnée sensible.
+[Chapitre 7](../cours/07-protocoles.qmd)
+:::
+
+::: {.question}
+**4.** Vrai ou faux : au départ d'un collaborateur, on désactive d'abord ses comptes, et on ne les
+supprime qu'après le délai de conservation.
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**Vrai.** Supprimer immédiatement fait perdre les traces et les données que l'organisation doit
+conserver. La suppression définitive intervient après le délai légal (LPD) ; les journaux d'audit
+restent, avec un accès restreint. [Chapitre 3](../cours/03-cycle-de-vie.qmd)
+:::
+
+## Théorie / QCM
+
+::: {.question}
+**5.** Lequel de ces moyens d'authentification résiste au phishing en temps réel (un attaquant qui
+relaie l'échange entre l'utilisateur et le vrai site) ?
+
+- a) un code reçu par SMS
+- b) un code TOTP généré par une application
+- c) une notification « Approuver ? » avec un nombre à recopier
+- d) une passkey FIDO2
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**d.** La preuve FIDO2 est liée cryptographiquement au nom de domaine du site : un faux site
+n'obtient rien d'utilisable. Le SMS et le TOTP se font relayer, et la notification avec code à
+recopier bloque la fatigue MFA mais pas le relais en temps réel.
+[Chapitre 5](../cours/05-authentification.qmd)
+:::
+
+::: {.question}
+**6.** Comment une application doit-elle stocker les mots de passe de ses utilisateurs ?
+
+- a) chiffrés avec AES, la clé étant gardée sur le serveur
+- b) hachés avec SHA-256
+- c) hachés avec Argon2id et un sel unique par utilisateur
+- d) en clair, mais dans une base dont l'accès est restreint
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**c.** Un mot de passe se hache, il ne se chiffre pas : le chiffrement est réversible pour
+quiconque obtient la clé. La fonction doit être lente et réglable. SHA-256 est trop rapide, et le
+sel rend inutiles les tables précalculées. [Chapitre 5](../cours/05-authentification.qmd)
+:::
+
+::: {.question}
+**7.** Marie est membre de l'équipe Prestations, qui est propriétaire du dossier Sinistres, qui
+contient le document D. Marie peut lire D parce que ces trois liens existent, sans qu'aucun rôle
+n'ait été créé pour ce dossier. De quel modèle s'agit-il ?
+
+- a) DAC
+- b) RBAC
+- c) ABAC
+- d) ReBAC
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+**d.** Dans le ReBAC, le droit vient d'une relation entre objets, comme le partage dans Google
+Drive. En RBAC, il faudrait un rôle par dossier, puis par sous-dossier.
+[Chapitre 4](../cours/04-autorisation.qmd)
+:::
+
+::: {.question}
+**8.** Qu'est-ce que l'accumulation de droits (*privilege creep*) ? Quelle en est la cause
+principale, et pourquoi est-ce un risque ?
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+- **Définition :** un collaborateur conserve les droits de ses postes successifs en plus de ceux de
+  son poste actuel.
+- **Cause :** chaque changement de poste ajoute des droits, et presque aucun n'en retire. Le
+  changement de poste est le maillon faible du cycle de vie.
+- **Risque :** l'utilisateur ordinaire devient sans le dire un compte à privilèges, donc une cible
+  de valeur. La séparation des tâches peut aussi être violée : la même personne peut, par exemple,
+  créer un fournisseur, saisir une facture et valider le paiement.
+- **Remède :** retirer les droits de l'ancien poste lors de la mutation, et conduire des revues des
+  accès.
+
+[Chapitre 3](../cours/03-cycle-de-vie.qmd)
+:::
+
+## Questions pratiques
+
+::: {.question}
+**9.** Une caisse de pension de 180 collaborateurs fait appel à six prestataires informatiques
+externes, qui ont des accès administrateur. Quel moyen d'authentification leur imposez-vous ?
+Justifiez en citant au moins une attaque concrète contre un moyen que vous écartez. Comment un
+prestataire récupère-t-il son accès s'il perd sa clé ?
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+- **Moyen :** passkeys ou clés FIDO2, résistantes au phishing (niveau AAL3).
+- **Moyens écartés :**
+  - le SMS, à cause du vol de numéro (*SIM swap*) et du relais du code par phishing ;
+  - la notification « Approuver ? », à cause de la fatigue MFA (cas Uber 2022).
+- **Récupération :** elle doit être au moins aussi forte que l'authentification qu'elle remplace.
+  - De préférence, une seconde passkey ou des codes de secours enregistrés à l'avance.
+  - S'il les a perdus, son responsable valide la demande et le support lui remet en main propre
+    (ou après vidéo-identification) un lien d'enrôlement à usage unique.
+  - Jamais par SMS, par lien e-mail ou par simple appel au support : la récupération deviendrait la
+    porte d'entrée de l'attaquant (cas MGM Resorts 2023, MFA réinitialisé par un appel au
+    support).
+
+[Chapitre 5](../cours/05-authentification.qmd) · étude de cas
+[Concevoir une politique d'authentification](politique-authentification.qmd)
+:::
+
+::: {.question}
+**10.** Un responsable reçoit le vendredi un fichier Excel de 400 lignes contenant des noms de
+groupes comme `GRP_APP_FIN_RW_L2`, à retourner le lundi. Il valide tout. Qu'est-ce qui ne va pas,
+et quelles améliorations proposez-vous ? Quel indicateur suivez-vous ?
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+- **Le problème :** la revue est illisible et trop volumineuse. Le responsable ne peut pas juger,
+  il valide tout, et elle ne corrige rien.
+- **Améliorations :**
+  - ne montrer que les accès qui ont changé depuis la dernière campagne ;
+  - traduire les groupes techniques en langage métier (« peut valider des paiements ») ;
+  - rendre le retrait aussi simple que la confirmation.
+- **Indicateur :** le taux de retrait. Une campagne qui retire 0 % des accès n'a rien mesuré ; une
+  bonne revue retire typiquement 5 à 10 % des accès.
+
+[Chapitre 8](../cours/08-gouvernance.qmd)
+:::
+
+::: {.question}
+**11.** Une application reçoit un jeton d'accès Google, appelle l'API de profil, lit l'adresse
+e-mail et considère l'utilisateur comme authentifié. Quelle est la faille ? Comment un attaquant
+l'exploite-t-il ? Que faut-il faire à la place ?
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+- **Faille :** l'application utilise OAuth 2.0 pour authentifier. Le jeton d'accès est destiné à
+  l'API, pas à l'application, et il ne prouve pas pour quelle application il a été émis.
+- **Exploitation :** un jeton d'accès obtenu pour une autre application (un jeu mobile, par
+  exemple) permet de se connecter sous l'adresse e-mail de la victime.
+- **Correction :** utiliser OpenID Connect, puis vérifier le jeton d'identité :
+  - sa signature, avec la clé publique du fournisseur ;
+  - l'émetteur (`iss`) ;
+  - le destinataire (`aud` doit être l'application elle-même) ;
+  - l'expiration (`exp`) ;
+  - le `nonce`.
+
+[Chapitre 7](../cours/07-protocoles.qmd)
+:::
+
+::: {.question}
+**12.** Un administrateur est licencié un lundi à 8 h. Le flux RH qui désactive les comptes tourne
+chaque nuit. Quel est le risque ? Décrivez dans l'ordre les actions à mener.
+:::
+
+::: {.callout-note title="Réponse" collapse="true"}
+- **Risque :** si on attend le flux de nuit, l'administrateur garde tous ses droits pendant toute
+  la journée. Il faut une procédure d'urgence, qui se compte en heures et non en jours.
+- **Actions, dans l'ordre :**
+  1. Bloquer l'authentification au fournisseur d'identité et révoquer les sessions et jetons en
+     cours. Un jeton signé reste valable jusqu'à son expiration, d'où l'intérêt des durées
+     courtes.
+  2. Désactiver ses comptes dans chaque application (SCIM, connecteurs, liste contrôlée pour les
+     applications non connectées) et retirer ses droits d'administration. Récupérer badge et
+     matériel.
+  3. Changer les secrets partagés qu'il connaissait : mots de passe partagés, comptes de service,
+     clés. C'est l'angle mort habituel.
+  4. Réattribuer sa messagerie, ses fichiers et ses rôles d'approbateur ou de propriétaire
+     d'application, pour une durée limitée.
+  5. Supprimer définitivement ses comptes après le délai de conservation ; les journaux d'audit
+     restent.
+
+[Chapitre 3](../cours/03-cycle-de-vie.qmd)
+:::

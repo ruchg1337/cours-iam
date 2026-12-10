@@ -83,6 +83,7 @@ website:
         - exercices/politique-authentification.qmd
         - exercices/diagnostic-architecture.qmd
         - exercices/questions-de-revision.qmd
+        - exercices/douze-questions.qmd
     - id: labo
       title: "Labo"
       style: floating
